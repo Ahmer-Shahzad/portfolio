@@ -188,6 +188,11 @@ strong { font-weight: 600; color: var(--fg); }
 .btn--primary:hover { box-shadow: 0 12px 36px -10px var(--glow), 0 0 0 4px color-mix(in srgb, var(--accent) 22%, transparent); }
 .btn--ghost { border-color: var(--line-strong); background: var(--glass); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
 .btn--ghost:hover { border-color: var(--accent); color: var(--accent-text); }
+.btn--primary:hover, .btn--ghost:hover { transform: translateY(-2px); }
+.btn--primary:active, .btn--ghost:active { transform: translateY(0) scale(0.97); }
+/* quiet text button (third action in a row) */
+.btn--text { padding: 0 var(--s1); color: var(--muted); }
+.btn--text:hover { color: var(--accent-text); }
 .btn--sm { min-height: 40px; padding: 0 var(--s2); }
 .btn--block { width: 100%; }
 
@@ -234,6 +239,7 @@ strong { font-weight: 600; color: var(--fg); }
 }
 .badge::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; animation: blink 1.4s steps(1) infinite; }
 @keyframes blink { 50% { opacity: 0; } }
+.badge--static::before { animation: none; }
 
 /* 4. Intro, scene, cursor ---------------------------------------------------- */
 .intro { display: none; }
@@ -613,6 +619,10 @@ strong { font-weight: 600; color: var(--fg); }
 .project__title { font-size: var(--t-xl); letter-spacing: -0.03em; }
 .project__subtitle { display: block; margin-top: 4px; font-size: var(--t-sm); font-weight: 500; letter-spacing: 0; color: var(--muted); }
 .project__lede { color: var(--muted); }
+.project__content > .project__lede { font-size: var(--t-sm); line-height: 1.55; max-width: 60ch; }
+.project__links { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s1) var(--s2); margin-top: auto; }
+/* the featured (newest) card gets a soft accent edge */
+.project--top { border-color: color-mix(in srgb, var(--accent) 35%, var(--line)); }
 
 .project__facts { display: grid; gap: var(--s2); }
 .project__facts > div { display: grid; gap: 4px; }

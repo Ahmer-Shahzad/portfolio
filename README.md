@@ -16,6 +16,7 @@ A personal portfolio site: six compact sections over one persistent 3D scene (Th
 └── assets/
     ├── favicon.svg
     ├── Muhammad_Ahmer_Shahzad_CV_Public.pdf   ← your CV ("Download CV" links)
+    ├── baltistan-vista/*.webp                 ← Baltistan Vista screenshots (generated)
     ├── printflow/*.webp                       ← PrintFlow screenshots (generated)
     ├── og-image.png                           ← social preview image (generated)
     └── flyboys-certificate.jpg                ← TODO: add this file
@@ -40,7 +41,8 @@ All text is in **`index.html`**. Each section starts with a comment banner such 
 
 - **Typing line:** the `data-type` attribute in the hero (keep the visible and `sr-only` copies the same).
 - **Skills:** each `<li data-skill="s-…" data-cat="…">` in the tab panels. The 3D sphere builds itself from these items (icon = `data-skill`, label = text, highlight group = `data-cat`), so a skill added here appears on the sphere too. Icons are the `#s-…` symbols in the sprite at the top of the page. Also add the icon to `.orbit-fallback`, the static ring shown without WebGL.
-- **Projects:** one `<article class="project">` per project, structured as Problem / What I built / Stack / My role.
+- **Projects:** one `<article class="project">` per project, structured as Problem / What I built / Stack / My role. Baltistan Vista (freelance client project) is first.
+- **Baltistan Vista live link:** the "Live site" button in `index.html` points to https://baltistanvista.com/.
 - **AA Graphics:** the two upcoming websites have `TODO` comments. Replace "Coming soon" and "Stack to be announced". When they ship, remove the `badge` and the `project--wip` class.
 - **CV:** replace `assets/Muhammad_Ahmer_Shahzad_CV_Public.pdf`, keeping the same name. The hero, navbar and contact links all point to it and download as `Muhammad-Ahmer-Shahzad-CV.pdf`.
 
@@ -58,6 +60,17 @@ All text is in **`index.html`**. Each section starts with a comment banner such 
 - Loads after first paint when the browser is idle. On phones and low-power devices it waits for the first touch or scroll and uses a lighter scene with no post-processing.
 - Pixel ratio is capped (≤ 2), and rendering pauses while the tab is hidden.
 - Without WebGL, or with `prefers-reduced-motion`, there's no 3D at all. A CSS gradient, a static orb and a static icon ring show instead, with no GSAP and no pinning.
+
+## Baltistan Vista screenshots
+
+The four screens in the Baltistan Vista card come from `tools/capture-baltistan.mjs`. To retake them, run the Baltistan Vista project with `npm run dev` (or use the live URL), then:
+
+```bash
+cd tools
+node capture-baltistan.mjs http://localhost:3000
+```
+
+It opens only public pages, blocks Firebase and analytics requests, and writes `assets/baltistan-vista/*.webp`.
 
 ## PrintFlow screenshots
 
