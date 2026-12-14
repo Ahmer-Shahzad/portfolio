@@ -17,7 +17,7 @@ A personal portfolio site: six compact sections over one persistent 3D scene (Th
     ├── favicon.svg
     ├── Muhammad_Ahmer_Shahzad_CV_Public.pdf   ← your CV ("Download CV" links)
     ├── baltistan-vista/*.webp                 ← Baltistan Vista screenshots (generated)
-    ├── printflow/*.webp                       ← PrintFlow screenshots (generated)
+    ├── printflow/printflow-1…4.webp           ← PrintFlow screenshots (1280 px + -720 for phones)
     ├── og-image.png                           ← social preview image (generated)
     └── flyboys-certificate.jpg                ← TODO: add this file
 ```
@@ -74,7 +74,9 @@ It opens only public pages, blocks Firebase and analytics requests, and writes `
 
 ## PrintFlow screenshots
 
-Until screenshots exist, the gallery shows an animated app skeleton ("Screenshots coming soon") and **requests no images**, so there are no 404s. To add them:
+The gallery shows four screens from `assets/printflow/`: `printflow-1.webp` (business dashboard), `-2` (job orders), `-3` (production board) and `-4` (sales invoices), each 1280 × 800 with a 720 px version for phones. To swap one, replace both files and keep the names. If the gallery's `data-ready` is `"false"`, it requests no images and shows an animated app skeleton instead.
+
+To capture new screenshots with the script instead (it writes different file names, so update the `<img>` paths afterwards):
 
 1. Make sure the PrintFlow folder is readable from your account (e.g. `C:\Users\Ahmer\Desktop\AA Graphics PC Software`).
 2. Run:
@@ -83,7 +85,7 @@ Until screenshots exist, the gallery shows an animated app skeleton ("Screenshot
    npm install
    node capture-printflow.mjs "C:\Users\Ahmer\Desktop\AA Graphics PC Software"
    ```
-3. In `index.html`, change the gallery's `data-ready="false"` to `data-ready="true"`.
+3. In `index.html`, point the PrintFlow gallery's `data-src`/`data-srcset` at the new files.
 
 The script opens only `demo\printflow-demo.html` and reads only `web\logo.svg`. It blocks `data\`, `secrets\`, `.env` files and Firebase inside the browser, and never writes into the PrintFlow folder. It signs in as **Sample Owner** and captures five business screens: dashboard, job orders, production board, invoices and quotations. It saves WebP files (2880 px plus a 1440 px version) and `assets/og-image.png`. It needs Google Chrome (or run `npx playwright install chromium` once). If sign-in fails, add `--headed` to watch it.
 
