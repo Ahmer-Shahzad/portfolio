@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Muhammad Ahmer Shahzad — Junior Full Stack Developer</title>
-  <meta name="description" content="Muhammad Ahmer Shahzad is a Junior Full Stack Developer (React, Next.js, Node.js, Firebase) and Software Engineering graduate from Air University. Built PrintFlow, a business management system for a printing company, and a customization platform for a US-based client.">
+  <meta name="description" content="Muhammad Ahmer Shahzad is a Junior Full Stack Developer (React, Next.js, Node.js, Firebase) and Software Engineering graduate from Air University. Built Baltistan Vista, a tour website with an admin panel for a Skardu tour company; PrintFlow, a business management system for a printing company; and a customization platform for a US-based client.">
   <meta name="author" content="Muhammad Ahmer Shahzad">
   <meta name="color-scheme" content="dark light">
   <meta name="theme-color" content="#050912">
@@ -185,7 +185,11 @@
               View Projects
               <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
             </a>
-            <a class="btn btn--ghost" href="assets/Muhammad_Ahmer_Shahzad_CV_Public.pdf" download="Muhammad-Ahmer-Shahzad-CV.pdf" data-magnetic>
+            <a class="btn btn--ghost" href="#contact" data-magnetic>
+              Contact
+              <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+            </a>
+            <a class="btn btn--text" href="assets/Muhammad_Ahmer_Shahzad_CV_Public.pdf" download="Muhammad-Ahmer-Shahzad-CV.pdf" data-magnetic>
               Download CV
               <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
             </a>
@@ -325,7 +329,87 @@
 
       <div class="work__viewport">
         <div class="work__track">
-          <!-- Project 01: PrintFlow -->
+          <!-- Project 01: Baltistan Vista (featured, freelance client project).
+               Screenshots: tools/capture-baltistan.mjs (public pages, local seed data). -->
+          <article class="project card card--lift project--feature project--top" id="baltistan-vista" data-tilt aria-labelledby="p0-title">
+            <div class="project__visual" data-depth>
+              <div class="pf-gallery" data-gallery data-ready="true">
+                <div class="device" data-device>
+                  <div class="device__bar" aria-hidden="true">
+                    <span></span><span></span><span></span>
+                    <em class="label">baltistan vista · live site</em>
+                  </div>
+                  <div class="device__screen">
+                    <div class="slide is-active" data-slide data-label="Home page">
+                      <img data-src="assets/baltistan-vista/home-1440.webp" data-srcset="assets/baltistan-vista/home-1440.webp 1440w, assets/baltistan-vista/home.webp 2880w" sizes="(min-width: 1024px) 560px, 92vw" width="1440" height="900" decoding="async" alt="Baltistan Vista home page with a K2 hero image, tour search and booking buttons">
+                    </div>
+                    <div class="slide" data-slide data-label="Tours &amp; treks">
+                      <img data-src="assets/baltistan-vista/tours-1440.webp" data-srcset="assets/baltistan-vista/tours-1440.webp 1440w, assets/baltistan-vista/tours.webp 2880w" sizes="(min-width: 1024px) 560px, 92vw" width="1440" height="900" decoding="async" alt="Baltistan Vista tours and treks list with type, style and destination filters">
+                    </div>
+                    <div class="slide" data-slide data-label="Tour details">
+                      <img data-src="assets/baltistan-vista/tour-1440.webp" data-srcset="assets/baltistan-vista/tour-1440.webp 1440w, assets/baltistan-vista/tour.webp 2880w" sizes="(min-width: 1024px) 560px, 92vw" width="1440" height="900" decoding="async" alt="Baltistan Vista tour details page with a photo gallery">
+                    </div>
+                    <div class="slide" data-slide data-label="Booking">
+                      <img data-src="assets/baltistan-vista/book-1440.webp" data-srcset="assets/baltistan-vista/book-1440.webp 1440w, assets/baltistan-vista/book.webp 2880w" sizes="(min-width: 1024px) 560px, 92vw" width="1440" height="900" decoding="async" alt="Baltistan Vista booking form">
+                    </div>
+                    <div class="skeleton" aria-hidden="true">
+                      <span class="skeleton__side"></span>
+                      <span class="skeleton__top"></span>
+                      <span class="skeleton__kpi"></span><span class="skeleton__kpi"></span><span class="skeleton__kpi"></span>
+                      <span class="skeleton__chart"></span>
+                      <span class="skeleton__rows"></span>
+                      <span class="skeleton__note label">Screenshots coming soon</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="pf-gallery__controls">
+                  <button class="icon-btn" type="button" data-prev aria-label="Previous screen">
+                    <svg class="icon icon--flip" aria-hidden="true"><use href="#i-chevron"/></svg>
+                  </button>
+                  <div class="pf-gallery__tabs" role="tablist" aria-label="Baltistan Vista screens"></div>
+                  <button class="icon-btn" type="button" data-next aria-label="Next screen">
+                    <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="project__content" data-depth>
+              <p class="project__meta label"><span class="accent">P / 01</span><span class="badge badge--static">Freelance client project</span><span>Skardu, Gilgit-Baltistan</span></p>
+              <h3 class="project__title" id="p0-title">Baltistan Vista Adventure Tours <span class="project__subtitle">Tour website with admin panel</span></h3>
+              <p class="project__lede">A complete tour website for a tour company in Skardu, Gilgit-Baltistan, with an admin panel where the client manages tours and content on their own.</p>
+
+              <dl class="project__facts">
+                <div>
+                  <dt class="label">What I built</dt>
+                  <dd>
+                    <ul class="features">
+                      <li>Tours &amp; treks with filters</li>
+                      <li>Day-by-day itineraries &amp; galleries</li>
+                      <li>Booking form → WhatsApp</li>
+                      <li>Admin: tours, prices, photos, videos</li>
+                      <li>Admin: destinations, gallery, settings</li>
+                      <li>Bookings inbox with status</li>
+                    </ul>
+                  </dd>
+                </div>
+                <div>
+                  <dt class="label">Stack</dt>
+                  <dd><ul class="tags"><li>Next.js</li><li>React</li><li>TypeScript</li><li>Tailwind CSS</li><li>Firebase Firestore</li><li>Firebase Authentication</li><li>Netlify</li></ul></dd>
+                </div>
+              </dl>
+
+              <div class="project__links">
+                <a class="btn btn--primary btn--sm" href="https://baltistanvista.com/" target="_blank" rel="noopener noreferrer" data-magnetic>
+                  Live site
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 02: PrintFlow -->
           <article class="project card card--lift project--feature" id="printflow" data-tilt aria-labelledby="p1-title">
             <div class="project__visual" data-depth>
               <!-- Screenshot gallery in a tilted 3D browser mockup that straightens on hover/scroll.
@@ -379,7 +463,7 @@
             </div>
 
             <div class="project__content" data-depth>
-              <p class="project__meta label"><span class="accent">P / 01</span><span>2026</span><span>AA Graphics · Rawalpindi</span></p>
+              <p class="project__meta label"><span class="accent">P / 02</span><span>2026</span><span>AA Graphics · Rawalpindi</span></p>
               <h3 class="project__title" id="p1-title">PrintFlow <span class="project__subtitle">Business Management System</span></h3>
 
               <dl class="project__facts">
@@ -418,7 +502,7 @@
             </div>
           </article>
 
-          <!-- Project 02: Flyboys Warehouse -->
+          <!-- Project 03: Flyboys Warehouse -->
           <article class="project card card--lift" data-tilt aria-labelledby="p2-title">
             <div class="project__visual" aria-hidden="true" data-depth>
               <!-- Illustrative mock of the product (no client data). -->
@@ -446,7 +530,7 @@
             </div>
 
             <div class="project__content" data-depth>
-              <p class="project__meta label"><span class="accent">P / 02</span><span>Final Year Project</span><span>Oct 2025 – May 2026</span></p>
+              <p class="project__meta label"><span class="accent">P / 03</span><span>Final Year Project</span><span>Oct 2025 – May 2026</span></p>
               <h3 class="project__title" id="p2-title">Flyboys Warehouse</h3>
 
               <dl class="project__facts">
@@ -480,24 +564,24 @@
             </div>
           </article>
 
-          <!-- Project 03: AA Graphics websites (work in progress). PrintFlow is complete and shown above. -->
+          <!-- Project 04: AA Graphics websites (work in progress). PrintFlow is complete and shown above. -->
           <article class="project card card--lift project--wip" data-tilt aria-labelledby="p3-title">
             <div class="project__content project__content--full" data-depth>
-              <p class="project__meta label"><span class="accent">P / 03</span><span class="badge">Work in progress</span></p>
+              <p class="project__meta label"><span class="accent">P / 04</span><span class="badge">Work in progress</span></p>
               <h3 class="project__title" id="p3-title">AA Graphics</h3>
               <p class="project__lede">Two upcoming websites for AA Graphics.</p>
 
               <div class="subprojects">
                 <!-- TODO: AA Graphics — Website 01: add description, stack and live link -->
                 <div class="subproject">
-                  <p class="label accent">03.1</p>
+                  <p class="label accent">04.1</p>
                   <h4 class="subproject__title">Website one</h4>
                   <p class="subproject__desc">Coming soon</p>
                   <ul class="tags"><li class="tags__todo">Stack to be announced</li></ul>
                 </div>
                 <!-- TODO: AA Graphics — Website 02: add description, stack and live link -->
                 <div class="subproject">
-                  <p class="label accent">03.2</p>
+                  <p class="label accent">04.2</p>
                   <h4 class="subproject__title">Website two</h4>
                   <p class="subproject__desc">Coming soon</p>
                   <ul class="tags"><li class="tags__todo">Stack to be announced</li></ul>
